@@ -1,0 +1,9 @@
+{
+    "name": "MyPlugin",
+    "type": "js",
+    "version": "0.1.0",
+    "author": "Nix24",
+    "description": "CloverNT JavaScript 插件模板",
+    "entry": "entries/main.cjs",
+    "rendererEntry": "entries/renderer.js"
+}
