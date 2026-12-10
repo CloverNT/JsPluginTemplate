@@ -1,29 +1,30 @@
 {
-    "name": "@nix24/clovernt-js-plugin-template",
+    "name": "MyPlugin",
     "type": "module",
     "version": "0.1.0",
     "private": true,
-    "description": "CloverNT JavaScript plugin template: pnpm + TypeScript + Vite + ESLint",
+    "description": "CloverNT JavaScript plugin template: pnpm + TypeScript + tsdown + ESLint",
     "author": {
         "name": "Nix24",
         "url": "https://nixy.ing",
         "email": "nix24nya@gmail.com"
     },
     "scripts": {
-        "build": "vite build --config vite.config.main.ts && vite build --config vite.config.renderer.ts",
+        "dev": "tsdown -w",
+        "build": "tsdown",
         "typecheck": "tsc --noEmit",
-        "lint": "eslint .",
-        "test": "pnpm build && node --test test/",
-        "plugin:pack": "pnpm build && node scripts/pack.mjs"
+        "lint": "eslint ."
     },
     "devDependencies": {
         "@antfu/eslint-config": "^10.0.0",
         "@clovernt/sdk": "github:CloverNT/clovernt-sdk#dev",
-        "@types/node": "^24.0.0",
+        "@clovernt/tsdown": "^0.1.0",
+        "@types/node": "^24.19.4",
+        "electron": "40.0.0",
         "eslint": "^10.16.0",
         "eslint-plugin-format": "^2.0.1",
         "jiti": "^2.7.0",
-        "typescript": "^6.0.3",
-        "vite": "^8.4.0"
+        "tsdown": "^0.23.9",
+        "typescript": "^6.0.3"
     }
 }

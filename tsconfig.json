@@ -1,8 +1,8 @@
 {
     "compilerOptions": {
-        "target": "ES2021",
+        "target": "ES2024",
         "lib": [
-            "ES2021",
+            "ES2024",
             "DOM",
             "DOM.Iterable"
         ],
@@ -10,9 +10,9 @@
         "moduleResolution": "Bundler",
         "resolveJsonModule": true,
         "types": [
-            "node",
-            "vite/client"
+            "node"
         ],
+        "allowImportingTsExtensions": true,
         "strict": true,
         "noEmit": true,
         "esModuleInterop": true,
@@ -21,9 +21,6 @@
         "skipLibCheck": true
     },
     "include": [
-        "src/**/*.ts",
-        "eslint.config.ts",
-        "vite.config.main.ts",
-        "vite.config.renderer.ts"
+        "**/*.ts"
     ]
 }
