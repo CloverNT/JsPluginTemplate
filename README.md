@@ -8,6 +8,14 @@ CloverNT JavaScript plugin template built on tsdown + CloverNT Plugin Developer.
 
 Entries are optional: the build includes whichever sources exist, but at least one must.
 
+## Quick Start
+
+```bash
+pnpx giget github:CloverNT/JsPluginTemplate my-first-clovernt-plugin
+# or
+pnpm dlx giget github:CloverNT/JsPluginTemplate my-first-clovernt-plugin
+```
+
 ## Scripts
 
 ```bash
