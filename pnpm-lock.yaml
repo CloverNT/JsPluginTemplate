@@ -192,7 +192,7 @@ importers:
         specifier: ^0.0.0-343e776
         version: 0.0.0-343e776(@types/node@24.19.4)(electron@40.0.0)
       '@clovernt/tsdown':
-        specifier: 0.2.1
+        specifier: ^0.2.1
         version: 0.2.1(tsdown@0.23.9(typescript@6.0.3))
       '@types/node':
         specifier: ^24.19.4
